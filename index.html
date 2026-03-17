@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社能登谷工務所</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif; color: #333; line-height: 1.8; }
+        .header {
+            background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+            color: white; padding: 80px 20px; text-align: center;
+        }
+        .header h1 { font-size: 2.2em; margin-bottom: 10px; letter-spacing: 2px; }
+        .header p { font-size: 1.1em; opacity: 0.9; }
+        .nav {
+            background: #1a365d; padding: 15px 0; text-align: center;
+            position: sticky; top: 0; z-index: 100;
+        }
+        .nav a { color: white; text-decoration: none; margin: 0 20px; font-size: 0.95em; letter-spacing: 1px; transition: opacity 0.3s; }
+        .nav a:hover { opacity: 0.7; }
+        .section { padding: 60px 20px; max-width: 900px; margin: 0 auto; }
+        .section h2 {
+            font-size: 1.8em; color: #1a365d; margin-bottom: 30px;
+            padding-bottom: 10px; border-bottom: 3px solid #2b6cb0; display: inline-block;
+        }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+        .about-card {
+            background: #ebf4ff; padding: 30px; border-radius: 8px; border-left: 4px solid #2b6cb0;
+        }
+        .about-card h3 { color: #2b6cb0; margin-bottom: 10px; }
+        .info-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .info-table th { background: #1a365d; color: white; padding: 12px 20px; text-align: left; width: 30%; }
+        .info-table td { padding: 12px 20px; border-bottom: 1px solid #e2e8f0; }
+        .contact-box {
+            background: #ebf4ff; padding: 40px; border-radius: 8px; text-align: center;
+        }
+        .contact-box .phone { font-size: 2em; color: #1a365d; font-weight: bold; margin: 20px 0; letter-spacing: 2px; }
+        .footer { background: #1a365d; color: white; text-align: center; padding: 30px 20px; }
+        .footer .credit { font-size: 0.8em; opacity: 0.6; margin-top: 10px; }
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.5em; }
+            .about-grid { grid-template-columns: 1fr; }
+            .nav a { margin: 0 10px; font-size: 0.85em; }
+            .contact-box .phone { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>株式会社能登谷工務所</h1>
+        <p>総合建設のプロフェッショナル</p>
+    </header>
+    <nav class="nav">
+        <a href="#about">会社概要</a>
+        <a href="#services">事業内容</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact">お問い合わせ</a>
+    </nav>
+    <section class="section" id="about">
+        <h2>会社概要</h2>
+        <table class="info-table">
+            <tr><th>会社名</th><td>株式会社能登谷工務所</td></tr>
+            <tr><th>所在地</th><td>秋田県秋田市旭南３－３－３０</td></tr>
+            <tr><th>電話番号</th><td>018-862-3315</td></tr>
+            <tr><th>FAX</th><td>018-862-3307</td></tr>
+            <tr><th>事業内容</th><td>総合建設</td></tr>
+        </table>
+    </section>
+    <section class="section" id="services" style="background: #f7fafc;">
+        <div style="max-width: 900px; margin: 0 auto;">
+            <h2>事業内容</h2>
+            <p style="margin-bottom: 20px;">土木工事、建築工事をはじめとする総合建設業</p>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>豊富な実績</h3>
+                    <p>秋田県を中心に、数多くの施工実績がございます。確かな技術と経験で、お客様のご要望にお応えします。</p>
+                </div>
+                <div class="about-card">
+                    <h3>地域密着</h3>
+                    <p>地元秋田に根ざした事業展開で、迅速な対応とアフターフォローをお約束します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="access">
+        <h2>アクセス</h2>
+        <p style="font-size: 1.1em; margin-bottom: 20px;">📍 秋田県秋田市旭南３－３－３０</p>
+        <iframe src="https://maps.google.com/maps?q=秋田県秋田市旭南３－３－３０&output=embed"
+            width="100%" height="350" style="border:0; border-radius: 8px;"
+            allowfullscreen="" loading="lazy"></iframe>
+    </section>
+    <section class="section" id="contact">
+        <h2>お問い合わせ</h2>
+        <div class="contact-box">
+            <p>お仕事のご相談・お見積りなど、お気軽にお問い合わせください。</p>
+            <div class="phone">📞 018-862-3315</div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>&copy; 株式会社能登谷工務所</p>
+        <p class="credit">Powered by くるるWeb制作</p>
+    </footer>
+    
+</body>
+</html>
